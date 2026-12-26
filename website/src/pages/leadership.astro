@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Arrow from '../components/Arrow.astro';
+import { profile, local } from '../data/site';
+---
+<Base title="Entrepreneurship & Leadership | Kris Rybak" description="Kris Rybak's entrepreneurial history, board experience and financial stewardship as trustee and finance director.">
+  <section class="wrap page-intro">
+    <p class="eyebrow">Entrepreneurship &amp; leadership</p>
+    <h1>Creating value.<br /><em>Taking responsibility.</em></h1>
+    <p class="lead">My experience extends beyond technology. As an entrepreneur, company director and former trustee and finance director, I've learned the importance of pairing ambition with sound governance, financial discipline and accountability.</p>
+  </section>
+  <section class="work-band" id="entrepreneurship">
+    <div class="wrap section detail-grid">
+      <div><p class="eyebrow">Entrepreneurial history</p><h2>From idea to business.</h2></div>
+      <div class="detail-list">
+        <article><h3>rybakdigital</h3><p>My own technology business, through which I developed software and published open-source packages. The experience brought commercial thinking and business ownership into my engineering practice.</p><a class="text-link" href="https://packagist.org/packages/rybakdigital/ucc">Explore public software work <Arrow diagonal /></a></article>
+        <article><h3>Elective Technology</h3><p>Experience in company directorship and technology delivery, including software products, application architecture and public libraries. Working at the intersection of business and engineering reinforced the importance of turning ideas into maintainable solutions.</p><a class="text-link" href={local('work/')}>Selected software projects <Arrow /></a></article>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" id="governance">
+    <div class="case-study-header">
+      <p class="eyebrow">Board leadership · Financial stewardship</p>
+      <h2>Restoring financial sustainability.</h2>
+      <p class="lead">As trustee and finance director of a resident-led property management organisation, I took responsibility for strengthening its finances and building a sustainable approach to long-term expenditure.</p>
+    </div>
+    <div class="impact-grid">
+      <article><strong>First-ever</strong><h3>Operating surplus</h3><p>From the year I took on the finance director role, the organisation operated in surplus for the first time in its history and continued to do so during my tenure.</p></article>
+      <article><strong>Long-term</strong><h3>Capital reserve</h3><p>Established a dedicated reserve for future capital expenditure, making long-term obligations part of the financial plan rather than an afterthought.</p></article>
+      <article><strong>Quarterly</strong><h3>Member reporting</h3><p>Published financial updates each quarter so that members could follow the budget and forecast expenditure throughout the year.</p></article>
+    </div>
+    <div class="case-study-outcome">
+      <p class="eyebrow">The outcome</p>
+      <h3>A balanced budget, transparent finances and member confidence.</h3>
+      <p>Financial stability was coupled with a healthy, acceptable budget and clearer communication. I was re-elected every year until my resignation, reflecting the confidence members placed in my stewardship.</p>
+    </div>
+  </section>
+  <section class="work-band">
+    <div class="wrap section detail-grid">
+      <div><p class="eyebrow">What I bring to engineering</p><h2>Business judgement meets technical expertise.</h2></div>
+      <div class="detail-list">
+        <article><h3>Commercial awareness</h3><p>Make technology choices with an understanding of cost, value, and long-term commitments.</p></article>
+        <article><h3>Governance and accountability</h3><p>Build confidence through transparent decisions, responsible stewardship and clear communication.</p></article>
+        <article><h3>Long-term thinking</h3><p>Design for sustainable operation, whether the challenge is financial planning or cloud architecture.</p><a href={profile.linkedin} class="text-link">Connect on LinkedIn <Arrow diagonal /></a></article>
+      </div>
+    </div>
+  </section>
+</Base>

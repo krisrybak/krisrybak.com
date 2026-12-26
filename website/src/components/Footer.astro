@@ -1,0 +1,24 @@
+---
+import { profile, local } from '../data/site';
+import Arrow from './Arrow.astro';
+---
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="footer-main">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Let's connect.</h2>
+        <p>Interested in cloud architecture, platform engineering or building better technology together?</p>
+      </div>
+      <div class="footer-links">
+        <a href={profile.linkedin}>LinkedIn <Arrow diagonal /></a>
+        <a href={profile.github}>GitHub <Arrow diagonal /></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <a href={local()} class="footer-brand">Kris Rybak<span>.</span></a>
+      <span>© {new Date().getFullYear()} Kris Rybak</span>
+      <span>Built with Astro.</span>
+    </div>
+  </div>
+</footer>
