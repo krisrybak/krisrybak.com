@@ -1,0 +1,19 @@
+---
+import { local } from '../data/site';
+const items = [
+  ['Home', ''], ['About', 'about/'], ['Work', 'work/'], ['Leadership', 'leadership/'], ['Writing', 'writing/']
+];
+const current = Astro.url.pathname.replace(/\/$/, '');
+---
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href={local()} class="brand" aria-label="Kris Rybak — home">
+      <span class="monogram" aria-hidden="true">kr<span>.</span></span>
+      <span>Kris Rybak</span>
+    </a>
+    <nav aria-label="Main navigation">
+      {items.map(([label, path]) => <a href={local(path)} aria-current={current === local(path).replace(/\/$/, '') ? 'page' : undefined}>{label}</a>)}
+    </nav>
+    <a class="header-contact" href={local('#contact')}>Get in touch <span aria-hidden="true">↗</span></a>
+  </div>
+</header>

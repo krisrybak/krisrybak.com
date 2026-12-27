@@ -1,0 +1,11 @@
+---
+import Arrow from './Arrow.astro';
+interface Props { project: { name: string; type: string; description: string; url: string; label: string }; }
+const { project } = Astro.props;
+---
+<article class="project-card">
+  <p class="small-label">{project.type}</p>
+  <h3>{project.name}</h3>
+  <p>{project.description}</p>
+  <a href={project.url} class="text-link">{project.label}<span class="sr-only">: {project.name}</span> <Arrow diagonal /></a>
+</article>
