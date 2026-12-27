@@ -28,7 +28,7 @@ npm run preview
 - Shared layout and SEO: `src/layouts/Base.astro`.
 - Style: `src/styles/global.css`, with Tailwind CSS available.
 - Portrait: user-approved existing LinkedIn portrait, optimized to WebP.
-- Writing uses Markdown content collections. Create posts in `src/content/writing` and use `draft: true` until their text is reviewed. Drafts are excluded from the generated site.
+- Writing uses Markdown content collections. Create posts in `src/content/writing` and use `draft: true` until their text is reviewed. Drafts are excluded from production builds and visible only in the owner-only editorial preview (`PUBLIC_SITE_PREVIEW=true`); do not deploy this preview build to a public host. Draft Markdown itself is visible in the public source repository, so never include confidential material.
 - The biography, wording of credentials and project descriptions are proposed copy; verify them before publication.
 - No analytics, trackers, external fonts, client-side JavaScript framework, or server/database required.
 

@@ -198,3 +198,15 @@ em { font-weight: 400; color: var(--accent); }
   .leadership-highlight, .impact-grid { grid-template-columns: 1fr; }
   .leadership-highlight article, .impact-grid article, .case-study-outcome { padding: 22px; }
 }
+
+/* Editorial preview and article cards */
+.writing-list { display: grid; gap: 18px; }
+.writing-list .review-note { max-width: 760px; color: var(--muted); margin-bottom: 6px; }
+.article-summary h2 { font-size: clamp(1.8rem, 3vw, 2.45rem); margin-bottom: 12px; }
+.article-summary h2 a:hover { color: var(--accent); }
+.article-summary > p:not(.eyebrow) { color: var(--muted); margin-bottom: 16px; }
+.article-summary > .eyebrow { margin-bottom: 10px; }
+.prose .draft-label { margin-top: 28px; margin-bottom: 0; }
+.prose li { margin-bottom: 10px; }
+.prose code { border-radius: 3px; background: #f0ede5; padding: 1px 4px; overflow-wrap: anywhere; }
+@media (max-width: 680px) { .article-summary { padding: 23px; } }
